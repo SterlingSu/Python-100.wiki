@@ -1,3 +1,5 @@
+https://zhuanlan.zhihu.com/p/22457315
+
 JSON（JavaScript Object Notation）是一个用于数据交换的文本格式，现时的标准为ECMA-404。
 例如，一个动态网页想从服务器获得数据时，服务器从数据库查找数据，然后把数据转换成 JSON 文本格式：
 ```JSON
